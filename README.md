@@ -80,7 +80,7 @@ open_to:    [Senior / Lead engineering roles, VAS & telecom consulting, collabor
 | **[Nova SMS Aggregator](https://rohalabs.pro.et/work/nova-sms)** | Telecom | Multi-tenant carrier SMS platform — SMPP/HTTP, SMS firewall, cost/quality routing, billing |
 | **[DeviceLens](https://rohalabs.pro.et/work/devicelens)** | Telecom | Device intelligence from operator signalling — SIM↔device mapping, SIM-swap/fraud, 5G readiness |
 | **[Core Insight](https://github.com/bereket-09/BituInsight)** | Telecom | Network KPI analytics with anomaly detection & forecasting |
-| **[TermDeck](https://rohalabs.pro.et/work/termdeck)** | Dev tools | macOS SSH/SFTP/RDP/AWS-SSM session manager with a Keychain vault & AI agents |
+| **[TermDeck](https://github.com/bereket-09/termdeck)** | Dev tools | macOS SSH/SFTP/RDP/AWS-SSM session manager with a Keychain vault & AI agents |
 | **[AuraMed Pharmacy](https://rohalabs.pro.et/work/auramed-pharmacy)** | Health | Pharmacy ERP — POS, batch/expiry stock, dispensing, multi-branch |
 | **[Kemer Learning](https://rohalabs.pro.et)** | Education | AI tutoring across subjects & grades, plus school management |
 | **[KiloCart](https://rohalabs.pro.et)** | Commerce | Retail POS + multi-vendor marketplace sharing catalog & stock |
@@ -92,35 +92,44 @@ open_to:    [Senior / Lead engineering roles, VAS & telecom consulting, collabor
 
 ## Featured Open Source
 
+Free, open-source apps you can download and use today.
+
+| App | What it is | Download |
+|:--|:--|:--|
+| **[TermDeck](https://github.com/bereket-09/termdeck)** | SSH, SFTP, RDP and AWS SSM session manager for macOS. A native MobaXterm / Termius alternative with a Keychain vault and AI copilot. | [macOS](https://github.com/bereket-09/termdeck/releases/latest) |
+| **[VPN Hub](https://github.com/bereket-09/vpn-hub)** | One window for all your VPNs: OpenConnect (AnyConnect, GlobalProtect, Fortinet, Pulse), WireGuard, WARP and NetBird. | [macOS · Windows](https://github.com/bereket-09/vpn-hub/releases/latest) |
+| **[Snip](https://github.com/bereket-09/snip)** | Menu bar screenshot and markup app for macOS. A lightweight Snagit / CleanShot X alternative. | [macOS](https://github.com/bereket-09/snip/releases/latest) |
+| **[DeviceLens](https://github.com/bereket-09/devicelens)** | Device intelligence for mobile operators: SIM swap and device change detection, EIR and fraud signals. | [Source](https://github.com/bereket-09/devicelens) |
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [Gleam](https://github.com/bereket-09/gleam)
-SwiftUI macOS system cleaner — reclaim disk space with a native, fast UI.
-`Swift` · `SwiftUI` · `macOS`
-
 ### [EthioLance](https://github.com/bereket-09/EthioLance)
 Ethiopian freelance marketplace with escrow milestones and Telegram alerts.
-`Full-stack` · `Payments` · `Telegram`
+`React` · `Node.js` · `Prisma` · `Telegram`
 
 ### [KeyPulse](https://github.com/bereket-09/keypulse-fullstack)
-API-key gateway — scoped keys, rate limits and usage analytics.
-`Node.js` · `API` · `Security`
+API-key gateway with scoped keys, rate limits and usage analytics.
+`Spring Boot` · `Next.js` · `Security`
+
+### [TeleUSSD](https://github.com/bereket-09/telegram-ussd-delight)
+USSD simulator that runs as a Telegram Mini App.
+`React` · `USSD` · `Telegram`
 
 </td>
 <td width="50%" valign="top">
 
-### [Snip](https://github.com/bereket-09/snip)
-Menu-bar screenshot & markup app for macOS.
-`Swift` · `macOS` · `Menu bar`
-
 ### [BizPulse](https://github.com/bereket-09/bizpulse)
-AI business advisor for small & medium enterprises.
-`AI` · `LLM` · `SME`
+AI business advisor for small and medium enterprises.
+`React Native` · `AI` · `SME`
+
+### [Clinic ERP](https://github.com/bereket-09/ERP-Based-Clinic-Management-System-Laravel)
+Clinic management system: reception, lab, pharmacy, wards and HR.
+`TypeScript` · `Healthcare` · `ERP`
 
 ### [LAN File Share](https://github.com/bereket-09/LAN-File-Share)
-Share files and folders across a local network — no cloud.
+Share files and folders across a local network, with no cloud.
 `Python` · `Networking` · `Desktop`
 
 </td>
