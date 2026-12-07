@@ -4,3 +4,6 @@
 *
 !README.md
 !.gitignore
+# Images the README shows, kept here so they never depend on outside services
+!assets/
+!assets/**
