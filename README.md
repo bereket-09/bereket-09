@@ -64,7 +64,7 @@ Full-stack developer, team lead and AI developer based in **Addis Ababa, Ethiopi
 
 | Project | What it is | Get it |
 |:--|:--|:--|
-| [**TermDeck**](https://github.com/bereket-09/termdeck) | SSH, SFTP, RDP & AWS SSM session manager for macOS, with a Keychain vault and AI copilot | [Download](https://github.com/bereket-09/termdeck/releases/latest) |
+| [**TermDeck**](https://github.com/bereket-09/termdeck) | SSH, SFTP, RDP & AWS SSM session manager for macOS, with a Keychain vault and AI copilot | [Download](https://github.com/bereket-09/RohaXterm/releases/latest) |
 | [**VPN Hub**](https://github.com/bereket-09/vpn-hub) | One window for all your VPNs — OpenConnect, WireGuard, WARP, NetBird | [Download](https://github.com/bereket-09/vpn-hub/releases/latest) |
 | [**Snip**](https://github.com/bereket-09/snip) | Menu-bar screenshot & markup app for macOS | [Download](https://github.com/bereket-09/snip/releases/latest) |
 | [**DeviceLens**](https://github.com/bereket-09/devicelens) | Device intelligence for mobile operators — SIM swap, EIR & fraud signals | Source |
