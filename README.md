@@ -48,7 +48,7 @@ Full-stack developer, team lead and AI developer based in **Addis Ababa, Ethiopi
       <b>Digital Campus</b><br /><sub>University platform, web & mobile · Education</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://rohalabs.pro.et/work/termdeck"><img src="./assets/work/termdeck-terminal.webp" alt="RohaXterm" /></a>
+      <a href="https://rohalabs.pro.et/work/rohaxterm"><img src="./assets/work/termdeck-terminal.webp" alt="RohaXterm" /></a>
       <b>RohaXterm</b><br /><sub>Native macOS SSH & server manager · Dev tools</sub>
     </td>
     <td width="33%" valign="top">
