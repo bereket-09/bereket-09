@@ -5,7 +5,7 @@
 <img src="./assets/typing.svg" alt="Full-Stack Developer · Team Lead · AI Developer" />
 
 <p>
-  <a href="https://bereket-zelalem.vercel.app"><img src="https://img.shields.io/badge/Portfolio-bereket--zelalem.vercel.app-4F7CFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://portfolio.bz-solutions.com"><img src="https://img.shields.io/badge/Portfolio-portfolio.bz--solutions.com-4F7CFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/bereket-zelalem/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://rohalabs.pro.et"><img src="https://img.shields.io/badge/Roha_Labs-111111?style=for-the-badge&logoColor=white" alt="Roha Labs" /></a>
   <a href="mailto:bereketyezelalem@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -15,15 +15,15 @@
 
 ## Hi, I'm Bereket
 
-Full-stack developer, team lead and AI developer based in **Addis Ababa, Ethiopia**. I've spent 5+ years building telecom platforms, web and mobile apps and AI products — from architecture to production. Today I lead engineering teams across **LATAM, EMEA and APAC** and build products at my studio, **[Roha Labs](https://rohalabs.pro.et)**.
+Full-stack developer, team lead and AI developer based in **Addis Ababa, Ethiopia**. I've spent 5+ years as a full-stack and backend engineer, telecom & VAS engineer and AI developer — from architecture to production. I'm an **international 24/7 team lead**, a project manager and an open-source contributor, and I build products at my studio, **[Roha Labs](https://rohalabs.pro.et)**.
 
 **Now**
 
-- **Team Lead** · PAiCore Technology — 24/7 telecom & VAS delivery across three regions
+- **Team Lead** · PAiCore Technology — international 24/7 telecom & VAS team
 - **Senior Backend Developer** · Infra Tech Software Services
 - **Founder & Lead Engineer** · [Roha Labs](https://rohalabs.pro.et) — 30+ products across 7 industries
 
-**Before** — Safaricom Ethiopia: Manager, Digital Channels · VAS Systems Engineer, where I architected the **iBEX** and **iNJERA** platforms (millions of transactions a day).
+**Before** — Safaricom Ethiopia: **Manager, Digital Channels Development & Operations**, leading the team that delivered the company's mobile apps, media apps, websites and other digital solutions; and **VAS Systems Engineer**, where I architected the **iBEX** and **iNJERA** platforms (millions of transactions a day).
 
 ## Selected work
 
